@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Actividad de Funciones JavaScript</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Actividad de Funciones JavaScript</h1>
+        
+        <!-- Función 1: Sumatoria hasta n -->
+        <div class="function-section">
+            <h2>1. Sumatoria desde 1 hasta n</h2>
+            <p>Ingrese un número entero menor que 100:</p>
+            <input type="number" id="sumatoria-input" min="1" max="99">
+            <button onclick="ejecutarSumatoria()">Calcular</button>
+            <div class="result" id="sumatoria-result"></div>
+        </div>
+        
+        <!-- Función 2: Número primo -->
+        <div class="function-section">
+            <h2>2. Verificar si un número es primo</h2>
+            <p>Ingrese un número:</p>
+            <input type="number" id="primo-input" min="1">
+            <button onclick="ejecutarPrimo()">Verificar</button>
+            <div class="result" id="primo-result"></div>
+        </div>
+        
+        <!-- Función 3: Cuenta regresiva -->
+        <div class="function-section">
+            <h2>3. Cuenta regresiva desde n</h2>
+            <p>Ingrese un número entero menor que 100:</p>
+            <input type="number" id="regresiva-input" min="1" max="99">
+            <button onclick="ejecutarRegresiva()">Mostrar</button>
+            <div class="result" id="regresiva-result"></div>
+        </div>
+        
+        <!-- Función 4: Sumatoria de pares -->
+        <div class="function-section">
+            <h2>4. Sumatoria de números pares en un rango</h2>
+            <p>Ingrese un número entero mayor que 10 y menor que 1000:</p>
+            <input type="number" id="pares-input" min="11" max="999">
+            <button onclick="ejecutarPares()">Calcular</button>
+            <div class="result" id="pares-result"></div>
+        </div>
+        
+        <!-- Función 5: Tabla de multiplicar -->
+        <div class="function-section">
+            <h2>5. Tabla de multiplicar hasta el 12</h2>
+            <p>Ingrese un número:</p>
+            <input type="number" id="tabla-input">
+            <button onclick="ejecutarTabla()">Mostrar tabla</button>
+            <div class="result" id="tabla-result"></div>
+        </div>
+        
+        <!-- Función 6: Ordenar arreglo -->
+        <div class="function-section">
+            <h2>6. Ordenar un arreglo de números</h2>
+            <p>Ingrese números separados por comas:</p>
+            <input type="text" id="arreglo-input" class="array-input" placeholder="Ejemplo: 3, 1, 4, 2">
+            <button onclick="ejecutarOrdenar()">Ordenar</button>
+            <div class="result" id="arreglo-result"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
